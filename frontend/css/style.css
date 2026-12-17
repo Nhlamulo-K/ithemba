@@ -94,3 +94,12 @@ nav {
 #province-filter {
   margin: 10px;
 }
+
+.service {
+  padding: 5px 10px;
+  background-color: #d785e7;
+}
+
+.service:nth-child(even) {
+  background-color: #9e5ea7;
+}
