@@ -2008,5 +2008,23 @@
       "year": 2025,
       "reported_count": 37869
     }
+  ],
+  "categories": [
+    {
+      "crime_category": "Rape",
+      "total": 235109
+    },
+    {
+      "crime_category": "Sexual assault",
+      "total": 42821
+    },
+    {
+      "crime_category": "Attempted sexual offences",
+      "total": 12949
+    },
+    {
+      "crime_category": "Contact sexual offences",
+      "total": 5345
+    }
   ]
 }

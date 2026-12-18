@@ -59,15 +59,37 @@ def get_trend(conn):
         })
     return result
 
+def get_by_category(conn):
+    cur = conn.cursor()
+    result = []
+
+    cur.execute(
+        """SELECT crime_category, SUM(reported_count) AS total
+        FROM crime_stats
+        WHERE crime_category IN ('Rape', 'Sexual assault', 'Attempted sexual offences', 'Contact sexual offences')
+        GROUP BY crime_category
+        ORDER BY total DESC"""
+    )
+    rows = cur.fetchall()
+    for row in rows:
+        result.append({
+            "crime_category": row[0],
+            "total": row[1]
+        })
+    
+    return result
+
 def export_insights(conn):
     all_data = get_list(conn)
     summary = get_summary(conn)
     trend = get_trend(conn)
+    categories = get_by_category(conn)
     path = Path(__file__).parent.parent.parent / "data" / "insights" / "insights.json"
     insights = {
         "list": all_data,
         "summary": summary,
-        "trend": trend
+        "trend": trend,
+        "categories": categories
     }
 
     with open(path, "w") as file:
@@ -81,4 +103,6 @@ if __name__ == "__main__":
     # print(summary)
     # trend = get_trend(conn)
     # print(trend)
+    # categories = get_by_category(conn)
+    # print(categories)
     export_insights(conn)
