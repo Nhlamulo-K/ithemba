@@ -30,6 +30,19 @@ fetch("../data/insights/insights.json")
                     label: "total count of offences per category",
                     data: total
                 }]
+            },
+            plugins: [ChartDataLabels],
+            options: {
+                plugins: {
+                    datalabels: {
+                        formatter: function (value, context) {
+                            const total = context.chart.data.datasets[0].data.reduce(function (sum, n) {
+                                return sum + n;
+                            }, 0);
+                            return ((value / total) * 100).toFixed(1) + "%"
+                        }
+                    }
+                }
             }
         })
         return console.log(data)
