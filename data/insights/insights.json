@@ -1947,40 +1947,40 @@
   ],
   "summary": [
     {
-      "province": "western-cape",
-      "reported_count": 39433
+      "province": "gauteng",
+      "reported_count": 61030
     },
     {
       "province": "kwazulu-natal",
       "reported_count": 55282
     },
     {
-      "province": "northern-cape",
-      "reported_count": 8262
+      "province": "eastern-cape",
+      "reported_count": 46179
     },
     {
-      "province": "mpumalanga",
-      "reported_count": 19507
-    },
-    {
-      "province": "north-west",
-      "reported_count": 21427
-    },
-    {
-      "province": "gauteng",
-      "reported_count": 61030
-    },
-    {
-      "province": "free-state",
-      "reported_count": 19675
+      "province": "western-cape",
+      "reported_count": 39433
     },
     {
       "province": "limpopo",
       "reported_count": 25429
     },
     {
-      "province": "eastern-cape",
-      "reported_count": 46179
+      "province": "north-west",
+      "reported_count": 21427
+    },
+    {
+      "province": "free-state",
+      "reported_count": 19675
+    },
+    {
+      "province": "mpumalanga",
+      "reported_count": 19507
+    },
+    {
+      "province": "northern-cape",
+      "reported_count": 8262
     }
   ],
   "trend": [

@@ -26,10 +26,11 @@ def get_summary(conn):
     result = []
 
     cur.execute(
-        """SELECT province, SUM(reported_count)
+        """SELECT province, SUM(reported_count) AS total
         FROM crime_stats
         WHERE crime_category = 'Sexual offences'
-        GROUP BY province"""
+        GROUP BY province
+        ORDER BY total DESC"""
     )
     rows = cur.fetchall()
 
